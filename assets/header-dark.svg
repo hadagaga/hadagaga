@@ -51,14 +51,13 @@
     <text x="798" y="109" text-anchor="middle" font-size="11" fill="#b7b0a5">高信噪比 · 可见性设计</text>
 
     <!-- Node 3 -->
-    <rect x="614" y="146" width="194" height="56" rx="11" fill="#2b2118" stroke="#5b3f28" stroke-width="1.5"/>
-    <text x="711" y="170" text-anchor="middle" font-size="13" font-weight="650" fill="#e6a06e">Reasoning &amp; Safe Action</text>
-    <text x="711" y="189" text-anchor="middle" font-size="11" fill="#c7ab92">策略决策 · 权限边界与验证</text>
+    <rect x="621" y="148" width="180" height="54" rx="11" fill="#2b2118" stroke="#5b3f28" stroke-width="1.5"/>
+    <text x="711" y="171" text-anchor="middle" font-size="13" font-weight="650" fill="#e6a06e">Reasoning &amp; Safe Action</text>
+    <text x="711" y="190" text-anchor="middle" font-size="11" fill="#c7ab92">策略决策 · 权限边界与验证</text>
 
-    <!-- Connecting Arrows -->
-    <path d="M692 95 L726 95" fill="none" stroke="#8f9aa6" stroke-width="1.6" marker-end="url(#arrow-dark)"/>
-    <path d="M798 124 L798 135 Q798 142 790 142 L772 142" fill="none" stroke="#8f9aa6" stroke-width="1.6"/>
-    <path d="M772 142 L772 144" fill="none" stroke="#8f9aa6" stroke-width="1.6" marker-end="url(#arrow-dark)"/>
-    <path d="M614 174 L588 174 Q580 174 580 166 L580 128" fill="none" stroke="#8f9aa6" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrow-dark)"/>
+    <!-- Symmetrical Closed-Loop Connecting Arrows -->
+    <path d="M692 95 L725 95" fill="none" stroke="#8f9aa6" stroke-width="1.6" marker-end="url(#arrow-dark)"/>
+    <path d="M832 124 L832 167 Q832 175 824 175 L806 175" fill="none" stroke="#8f9aa6" stroke-width="1.6" marker-end="url(#arrow-dark)"/>
+    <path d="M621 175 L598 175 Q590 175 590 167 L590 129" fill="none" stroke="#8f9aa6" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrow-dark)"/>
   </g>
 </svg>
