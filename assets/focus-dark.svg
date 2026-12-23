@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 156" width="920" height="156" role="img" aria-label="Research Focus Matrix">
+  <rect x="1" y="1" width="918" height="154" rx="16" fill="#171716" stroke="#312e2a" stroke-width="1.4"/>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Noto Sans SC', sans-serif">
+    <!-- Card 1 -->
+    <rect x="18" y="18" width="282" height="120" rx="12" fill="#201f1d" stroke="#314761" stroke-width="1.3"/>
+    <rect x="18" y="18" width="282" height="34" rx="12" fill="#1b242f"/>
+    <text x="34" y="40" font-size="13" font-weight="650" fill="#8ab4e0">01 · Agent 架构与 Harness</text>
+    <text x="34" y="74" font-size="12.5" fill="#ece7df">Agent Loop · 多 Agent 协作 · 源码拆解</text>
+    <text x="34" y="96" font-size="12" fill="#b7b0a5">Cairn / sapper-v2 / FinalHalo 工程实践</text>
+    <text x="34" y="120" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11" fill="#878076">Python · TypeScript · Astro</text>
+
+    <!-- Card 2 -->
+    <rect x="319" y="18" width="282" height="120" rx="12" fill="#201f1d" stroke="#2c5347" stroke-width="1.3"/>
+    <rect x="319" y="18" width="282" height="34" rx="12" fill="#192a25"/>
+    <text x="335" y="40" font-size="13" font-weight="650" fill="#69c5ae">02 · 上下文工程与信息论</text>
+    <text x="335" y="74" font-size="12.5" fill="#ece7df">信息可见性 · 证据缺口 · 索引归档</text>
+    <text x="335" y="96" font-size="12" fill="#b7b0a5">香农信息论 · Predictive V-Information</text>
+    <text x="335" y="120" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11" fill="#878076">Fact Mirroring · Evaluation</text>
+
+    <!-- Card 3 -->
+    <rect x="620" y="18" width="282" height="120" rx="12" fill="#201f1d" stroke="#5b3f28" stroke-width="1.3"/>
+    <rect x="620" y="18" width="282" height="34" rx="12" fill="#2b2118"/>
+    <text x="636" y="40" font-size="13" font-weight="650" fill="#e6a06e">03 · 安全研究与边界防御</text>
+    <text x="636" y="74" font-size="12.5" fill="#ece7df">运行时权限边界 · 代码审计 · 漏洞机理</text>
+    <text x="636" y="96" font-size="12" fill="#b7b0a5">Java / Python / PHP · Windows 机制</text>
+    <text x="636" y="120" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11" fill="#878076">Agent Security · Code Audit</text>
+  </g>
+</svg>

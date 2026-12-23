@@ -1,0 +1,74 @@
+name: Sync Latest Blog Posts
+
+on:
+  schedule:
+    # Run daily at 12:15 Asia/Shanghai (04:15 UTC) — right after scheduled blog posts go live
+    - cron: '15 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repo
+        uses: actions/checkout@v4
+
+      - name: Fetch hada.asia RSS and update README
+        run: |
+          python3 - <<'PY'
+          import re, urllib.request, xml.etree.ElementTree as ET
+          from email.utils import parsedate_to_datetime
+
+          RSS_URL = "https://hada.asia/rss.xml"
+          req = urllib.request.Request(RSS_URL, headers={"User-Agent": "hada-profile-sync/1.0"})
+          with urllib.request.urlopen(req, timeout=20) as resp:
+              xml_data = resp.read()
+
+          root = ET.fromstring(xml_data)
+          items = root.findall("./channel/item")[:5]
+          lines = []
+          for item in items:
+              title = (item.findtext("title") or "").strip()
+              link = (item.findtext("link") or "").strip()
+              pub = (item.findtext("pubDate") or "").strip()
+              date_str = ""
+              if pub:
+                  try:
+                      date_str = parsedate_to_datetime(pub).strftime("%Y-%m-%d")
+                  except Exception:
+                      date_str = pub[:10]
+              if title and link:
+                  lines.append(f"- `{date_str}` · [{title}]({link})")
+
+          if not lines:
+              raise SystemExit("No RSS items found")
+
+          block = "<!-- BLOG-POST-LIST:START -->\n" + "\n".join(lines) + "\n<!-- BLOG-POST-LIST:END -->"
+          with open("README.md", encoding="utf-8") as f:
+              readme = f.read()
+
+          updated = re.sub(
+              r"<!-- BLOG-POST-LIST:START -->[\s\S]*?<!-- BLOG-POST-LIST:END -->",
+              block,
+              readme,
+              count=1,
+          )
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(updated)
+          print("Updated", len(lines), "posts from RSS.")
+          PY
+
+      - name: Commit changes if updated
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet README.md; then
+            git add README.md
+            git commit -m "chore: sync latest blog posts from hada.asia"
+            git push
+          else
+            echo "No changes to README.md"
+          fi

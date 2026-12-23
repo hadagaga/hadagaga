@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 248" width="920" height="248" role="img" aria-label="hada — Agent Research, Context Engineering, and Security">
+  <defs>
+    <marker id="arrow-light" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L9 5 L0 9 L2.2 5 Z" fill="#637384"/>
+    </marker>
+    <pattern id="dots-light" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#e5ddd0"/>
+    </pattern>
+  </defs>
+
+  <!-- Warm Editorial Paper Canvas -->
+  <rect x="1" y="1" width="918" height="246" rx="18" fill="#faf8f4" stroke="#e5ddd0" stroke-width="1.5"/>
+  <rect x="520" y="14" width="384" height="220" rx="14" fill="url(#dots-light)" opacity="0.65"/>
+
+  <!-- Left: Editorial Identity -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Noto Sans SC', sans-serif">
+    <!-- Status Pill -->
+    <rect x="38" y="34" width="302" height="26" rx="13" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1"/>
+    <circle cx="54" cy="47" r="3.5" fill="#196858"/>
+    <text x="66" y="51" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11" font-weight="600" fill="#196858" letter-spacing="0.4">AGENT RESEARCH · CONTEXT · SECURITY</text>
+
+    <!-- Main Name -->
+    <text x="38" y="108" font-size="42" font-weight="700" fill="#1f262e" letter-spacing="-1">hada</text>
+    <text x="150" y="106" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="14" fill="#7a8694">/ hada.asia</text>
+
+    <!-- Positioning Subtitle -->
+    <text x="38" y="142" font-size="15.5" font-weight="500" fill="#2d4e73">有安全背景的 Agent 技术研究与实践者</text>
+    <text x="38" y="168" font-size="13.5" fill="#53606e">关注系统底层、上下文工程、信息可见性与运行时权限边界。</text>
+
+    <!-- Compact Meta Tags -->
+    <rect x="38" y="188" width="132" height="26" rx="7" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1"/>
+    <text x="104" y="205" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="600" fill="#2d4e73">Building FinalHalo</text>
+
+    <rect x="180" y="188" width="126" height="26" rx="7" fill="#ffefdf" stroke="#ebc7a5" stroke-width="1"/>
+    <text x="243" y="205" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="600" fill="#984919">Fix Model, Study Harness</text>
+  </g>
+
+  <!-- Right: Minimal Agent Loop Editorial Diagram -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', sans-serif">
+    <!-- Outer Frame -->
+    <rect x="536" y="28" width="350" height="192" rx="14" fill="#ffffff" fill-opacity="0.72" stroke="#e2d9cc" stroke-width="1.2"/>
+    <text x="556" y="52" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600" fill="#7a8694" letter-spacing="0.8">AGENT LOOP · FACT MIRRORING</text>
+
+    <!-- Node 1: Facts / Environment -->
+    <rect x="556" y="66" width="136" height="58" rx="11" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.4"/>
+    <text x="624" y="90" text-anchor="middle" font-size="13" font-weight="650" fill="#2d4e73">Facts &amp; State</text>
+    <text x="624" y="109" text-anchor="middle" font-size="11" fill="#53606e">环境观察 · 证据图谱</text>
+
+    <!-- Node 2: Context Harness -->
+    <rect x="730" y="66" width="136" height="58" rx="11" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.4"/>
+    <text x="798" y="90" text-anchor="middle" font-size="13" font-weight="650" fill="#196858">Context Harness</text>
+    <text x="798" y="109" text-anchor="middle" font-size="11" fill="#53606e">高信噪比 · 可见性设计</text>
+
+    <!-- Node 3: Model & Boundary -->
+    <rect x="614" y="146" width="194" height="56" rx="11" fill="#ffefdf" stroke="#ebc7a5" stroke-width="1.5"/>
+    <text x="711" y="170" text-anchor="middle" font-size="13" font-weight="650" fill="#984919">Reasoning &amp; Safe Action</text>
+    <text x="711" y="189" text-anchor="middle" font-size="11" fill="#7c563a">策略决策 · 权限边界与验证</text>
+
+    <!-- Connecting Arrows -->
+    <path d="M692 95 L726 95" fill="none" stroke="#637384" stroke-width="1.6" marker-end="url(#arrow-light)"/>
+    <path d="M798 124 L798 135 Q798 142 790 142 L772 142" fill="none" stroke="#637384" stroke-width="1.6"/>
+    <path d="M772 142 L772 144" fill="none" stroke="#637384" stroke-width="1.6" marker-end="url(#arrow-light)"/>
+    <path d="M614 174 L588 174 Q580 174 580 166 L580 128" fill="none" stroke="#637384" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrow-light)"/>
+  </g>
+</svg>
