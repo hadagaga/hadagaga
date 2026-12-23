@@ -28,11 +28,11 @@
     <text x="38" y="168" font-size="13.5" fill="#b7b0a5">关注系统底层、上下文工程、信息可见性与运行时权限边界。</text>
 
     <!-- Compact Meta Tags -->
-    <rect x="38" y="188" width="132" height="26" rx="7" fill="#1c2530" stroke="#324861" stroke-width="1"/>
-    <text x="104" y="205" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="600" fill="#8ab4e0">Building FinalHalo</text>
+    <rect x="38" y="188" width="156" height="27" rx="7" fill="#1c2530" stroke="#324861" stroke-width="1"/>
+    <text x="116" y="205.5" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="600" fill="#8ab4e0">Building FinalHalo</text>
 
-    <rect x="180" y="188" width="126" height="26" rx="7" fill="#2c2219" stroke="#593f29" stroke-width="1"/>
-    <text x="243" y="205" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="600" fill="#e6a06e">Fix Model, Study Harness</text>
+    <rect x="206" y="188" width="202" height="27" rx="7" fill="#2c2219" stroke="#593f29" stroke-width="1"/>
+    <text x="307" y="205.5" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="600" fill="#e6a06e">Fix Model, Study Harness</text>
   </g>
 
   <!-- Right: Minimal Agent Loop Editorial Diagram -->
